@@ -1,0 +1,13 @@
+{
+  "name": "inyrian-sagas",
+  "version": "1.0.0",
+  "description": "Jogo de estratégia em tempo real de alta fantasia para navegador",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server . -p 8080 -c-1",
+    "test": "node testes/idiomas/chk.js && node testes/br.js && node testes/brv.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

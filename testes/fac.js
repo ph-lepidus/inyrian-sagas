@@ -1,0 +1,2 @@
+const {run}=require('./bal.js');(async()=>{const [,,d,s0,n,pr]=process.argv,jobs=[];for(const [a,b] of (pr?pr.split(',').map(x=>x.split('')):[['h','a'],['h','o'],['a','o']]))for(let k=+s0;k<+s0+ +n;k++)jobs.push({seed:300+k*11,max:35,p:k%2?[[a,d],[b,d]]:[[b,d],[a,d]]});
+const r=await run(jobs),t={};for(const x of r){const [p,q]=x.p.map(y=>y[0]),key=[p,q].sort().join('-');t[key]=t[key]||{};const w=x.over>0?p:x.over<0?q:'draw';t[key][w]=(t[key][w]||0)+1}console.log(d,JSON.stringify(t),'dur',r.map(x=>x.t).join(' '))})()
