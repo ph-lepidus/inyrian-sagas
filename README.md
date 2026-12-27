@@ -2,6 +2,8 @@
 
 Jogo de estratégia em tempo real (RTS) de alta fantasia, em 3D, que roda no navegador. Inspirado em Warcraft III, ele se passa no continente de Inyria: escolha um povo, construa a base, colete ouro e madeira, treine heróis e tropas e destrua as bases inimigas.
 
+**Jogue no navegador: https://ph-lepidus.github.io/inyrian-sagas/**
+
 Textos em inglês (padrão), português brasileiro e espanhol.
 
 ## Facções
@@ -15,7 +17,7 @@ Textos em inglês (padrão), português brasileiro e espanhol.
 
 ## Como jogar
 
-Baixe o repositório e abra o arquivo `index.html` no navegador. Não há nada para instalar nem compilar. A internet só é usada para carregar as fontes.
+Abra o [link do jogo](https://ph-lepidus.github.io/inyrian-sagas/). Para jogar a partir de uma cópia sua, baixe o repositório e abra o arquivo `index.html` no navegador. Não há nada para instalar nem compilar. A internet só é usada para carregar as fontes.
 
 Para usar um servidor local (precisa do [Node.js](https://nodejs.org)):
 
