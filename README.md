@@ -66,6 +66,7 @@ npm test
 | `node testes/br.js`, `node testes/brv.js` | Partida completa no navegador, com salvar e retomar |
 | `node testes/teclas.js`, `ctrl.js`, `grp.js` | Atalhos e grupos de tropas |
 | `node testes/creep.js` | Criaturas neutras só lutam se forem atacadas |
+| `node testes/torres.js` | Torres só atiram em construções quando não há tropas no alcance |
 | `node testes/her.js normal 0 10 vh,va,vo` | Vitórias da IA contra a IA, por par de facções |
 | `node testes/arena.js 4` | Lutas entre exércitos de mesmo custo |
 
